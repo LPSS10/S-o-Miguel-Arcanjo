@@ -6,7 +6,7 @@ Um espaço de recolhimento e devoção católica dedicado a São Miguel Arcanjo,
 
 ## 📸 Prévia do Portal
 
-![Tela inicial do Portal Litúrgico de São Miguel Arcanjo](assets/preview-portal.png)
+![Tela inicial do Portal Litúrgico de São Miguel Arcanjo](assets/img/preview-portal.png)
 
 ## ✨ Funcionalidades
 
