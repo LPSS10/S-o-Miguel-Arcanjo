@@ -1,0 +1,434 @@
+/* =========================================================
+   ESTILOS GLOBAIS — PORTAL SÃO MIGUEL ARCANJO
+   Caminho: src/styles/global.css
+   ========================================================= */
+
+@import "./variables.css";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--fonte-corpo);
+  background-color: var(--marfim-fundo);
+  color: var(--texto-principal);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--fonte-titulo);
+  color: var(--azul-profundo);
+  line-height: 1.25;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.container {
+  width: min(1140px, 92%);
+  margin: 0 auto;
+}
+
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-main {
+  flex: 1;
+  padding: 40px 0 72px;
+}
+
+/* Cabeçalho */
+.site-header {
+  background-color: var(--azul-profundo);
+  color: var(--branco-puro);
+  border-bottom: 3px solid var(--dourado-sacro);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: none;
+  border: none;
+  color: var(--branco-puro);
+}
+
+.brand-symbol {
+  color: var(--dourado-sacro);
+  font-size: 1.35rem;
+}
+
+.brand-name {
+  font-family: var(--fonte-titulo);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1px solid rgba(200, 155, 60, 0.45);
+  color: var(--branco-puro);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+  background-color: var(--dourado-sacro);
+  color: var(--azul-profundo);
+  border-color: var(--dourado-sacro);
+}
+
+/* Botões */
+.btn-primary {
+  background-color: var(--azul-profundo);
+  color: var(--branco-puro);
+  border: 1px solid var(--azul-profundo);
+  padding: 12px 22px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--azul-medio);
+}
+
+.btn-gold {
+  background-color: var(--dourado-sacro);
+  color: var(--azul-profundo);
+  border: 1px solid var(--dourado-sacro);
+  padding: 12px 22px;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.btn-gold:hover {
+  filter: brightness(1.06);
+}
+
+.btn-secondary {
+  background-color: var(--branco-puro);
+  color: var(--azul-profundo);
+  border: 1px solid var(--borda-sutil);
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  border-color: var(--dourado-sacro);
+  background-color: var(--dourado-suave);
+}
+
+/* Hero e Seções */
+.hero-section {
+  background: linear-gradient(135deg, var(--azul-profundo) 0%, #17345e 100%);
+  color: var(--branco-puro);
+  padding: 56px 0;
+  border-bottom: 4px solid var(--dourado-sacro);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(200, 155, 60, 0.18);
+  border: 1px solid var(--dourado-sacro);
+  color: var(--dourado-suave);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.hero-section h1 {
+  color: var(--branco-puro);
+  font-size: clamp(2rem, 3.5vw, 2.85rem);
+  margin-bottom: 16px;
+}
+
+.hero-lead {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 1.05rem;
+  margin-bottom: 24px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.scripture-card,
+.info-card,
+.form-card {
+  background-color: var(--branco-puro);
+  color: var(--texto-principal);
+  border: 1px solid var(--borda-sutil);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--sombra-card);
+}
+
+.scripture-card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--borda-sutil);
+  padding-bottom: 10px;
+}
+
+.scripture-list {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  font-size: 0.94rem;
+}
+
+/* Filtros e Grid de Orações */
+.section-header {
+  margin-bottom: 28px;
+}
+
+.section-header h1,
+.section-header h2 {
+  font-size: 1.85rem;
+  margin-bottom: 8px;
+}
+
+.section-header p {
+  color: var(--texto-secundario);
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.filter-chip {
+  background-color: var(--branco-puro);
+  border: 1px solid var(--borda-sutil);
+  color: var(--texto-principal);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.filter-chip.active,
+.filter-chip:hover {
+  background-color: var(--azul-profundo);
+  color: var(--branco-puro);
+  border-color: var(--azul-profundo);
+}
+
+.prayers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 22px;
+}
+
+.prayer-card {
+  background-color: var(--branco-puro);
+  border: 1px solid var(--borda-sutil);
+  border-top: 4px solid var(--dourado-sacro);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--sombra-card);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.prayer-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--sombra-hover);
+}
+
+.prayer-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.prayer-badge {
+  background-color: var(--dourado-suave);
+  color: var(--dourado-escuro);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.prayer-time {
+  color: var(--texto-secundario);
+  font-size: 0.82rem;
+}
+
+.prayer-origin {
+  font-size: 0.85rem;
+  color: var(--vinho-liturgico);
+  font-weight: 600;
+  margin: 4px 0 10px;
+}
+
+.prayer-summary {
+  font-size: 0.95rem;
+  color: var(--texto-principal);
+  margin-bottom: 12px;
+}
+
+.prayer-guidance {
+  background-color: var(--marfim-fundo);
+  border-left: 3px solid var(--dourado-sacro);
+  padding: 10px 12px;
+  font-size: 0.88rem;
+  color: var(--texto-secundario);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.prayer-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Página de Cadastro */
+.cadastro-layout {
+  display: grid;
+  grid-template-columns: 1.35fr 0.9fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--azul-profundo);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 11px 14px;
+  border: 1px solid var(--borda-sutil);
+  border-radius: var(--radius-sm);
+  background-color: var(--marfim-fundo);
+  color: var(--texto-principal);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: 2px solid var(--dourado-sacro);
+  background-color: var(--branco-puro);
+}
+
+.form-group textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.feedback-box {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  background-color: #eaf6ee;
+  border: 1px solid #9bd1ae;
+  color: #1c5b34;
+  font-size: 0.94rem;
+}
+
+/* Rodapé */
+.site-footer {
+  background-color: var(--azul-profundo);
+  color: var(--branco-puro);
+  border-top: 3px solid var(--dourado-sacro);
+  padding: 28px 0;
+  margin-top: auto;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-brand {
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  color: var(--dourado-sacro);
+  margin-bottom: 4px;
+}
+
+.footer-copy {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 860px) {
+  .hero-grid,
+  .cadastro-layout {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Símbolo da Coroa Angélica">
+  <rect width="200" height="200" rx="24" fill="#faf8f5" stroke="#e2dcd0" stroke-width="2" />
+  <circle cx="100" cy="100" r="64" fill="none" stroke="#c89b3c" stroke-width="2.5" />
+  <circle cx="100" cy="100" r="46" fill="none" stroke="#0f2544" stroke-width="1.5" opacity="0.45" />
+  
+  <circle cx="100" cy="36" r="6" fill="#7a1c24" />
+  <circle cx="141" cy="48" r="6" fill="#c89b3c" />
+  <circle cx="163" cy="84" r="6" fill="#c89b3c" />
+  <circle cx="158" cy="126" r="6" fill="#c89b3c" />
+  <circle cx="126" cy="158" r="6" fill="#c89b3c" />
+  <circle cx="84" cy="163" r="6" fill="#c89b3c" />
+  <circle cx="48" cy="141" r="6" fill="#c89b3c" />
+  <circle cx="37" cy="100" r="6" fill="#c89b3c" />
+  <circle cx="59" cy="48" r="6" fill="#c89b3c" />
+  <text x="100" y="106" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="22" font-weight="700" fill="#0f2544">✦</text>
+</svg>

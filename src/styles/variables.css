@@ -1,0 +1,32 @@
+/* =========================================================
+   VARIÁVEIS VISUAIS — PORTAL SÃO MIGUEL ARCANJO
+   Caminho: src/styles/variables.css
+   ========================================================= */
+
+:root {
+  /* Paleta Litúrgica */
+  --azul-profundo: #0f2544;
+  --azul-medio: #1b3b6f;
+  --dourado-sacro: #c89b3c;
+  --dourado-escuro: #9e7623;
+  --dourado-suave: #f3e5c0;
+  --marfim-fundo: #faf8f5;
+  --branco-puro: #ffffff;
+  --vinho-liturgico: #7a1c24;
+
+  /* Tipografia e Contraste */
+  --texto-principal: #1e242b;
+  --texto-secundario: #525f70;
+  --borda-sutil: #e2dcd0;
+
+  /* Fontes */
+  --fonte-titulo: "Cinzel", Georgia, serif;
+  --fonte-corpo: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Raios e Sombras */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --sombra-card: 0 10px 28px rgba(15, 37, 68, 0.08);
+  --sombra-hover: 0 14px 34px rgba(15, 37, 68, 0.14);
+}
